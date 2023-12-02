@@ -27,7 +27,7 @@ Las condicionales en Python permiten establecer una serie de condiciones al inte
 
 En python existen dos formas de realizar una condicional, esta la condicional simple y la condicional compuesta.
 
-### Condicional simple:
+**1. Condicional simple:**
 
 La palabra clave **if** inicia la condicional y solo se ejecuta cuando la condición propuesta es verdadera, además se deberá poner al final de la línea unos dos puntos, la palabra clave **else** funciona cuando la condición realizada en **if** es falsa, y asi mismo en su misma línea de código termina con dos puntos
 La estructura de la condicional simple es la siguiente:
@@ -40,7 +40,7 @@ else:
 ```
 
  
-### Condicional compuesta:
+**2. Condicional compuesta:**
 
 En este caso se agrega como segunda opción la palabra clave **elif**, la cual se ejecuta una vez que la condición del **if** es falsa y su condición es verdadera
 La estructura de la condicional compuesta es la siguiente:
@@ -55,7 +55,7 @@ else:
 ```
 
 ### Ciclo Repetitivo
-### Ciclo While:
+**Ciclo While:**
 Los ciclos **while** son una estructura cíclica, que nos permite ejecutar una o varias líneas de código de manera repetitiva sin necesidad de tener un valor inicial e incluso a veces sin siquiera conocer cuando se va a dar el valor final que esperamos. En Python este ciclo repetitivo consta de la palabra clave **while** que se encarga de iniciar esta estructura repetitiva y también de verificar si la condición es verdadera, así mismo al final de la línea de código se deberá poner dos puntos. El ciclo while tiene la siguiente estructura
 
 ```
