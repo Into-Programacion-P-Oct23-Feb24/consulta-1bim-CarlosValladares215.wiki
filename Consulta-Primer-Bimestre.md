@@ -66,8 +66,8 @@ while n != 6:
 ```
 ### Fuentes de informaciónn
 
-Fuentes de información 1: [¿Cómo ingresar datos por teclado en Python?](https://www.programarya.com/Cursos/Python/entrada-y-lectura-de-datos)
+**Fuentes de información 1:** [¿Cómo ingresar datos por teclado en Python?](https://www.programarya.com/Cursos/Python/entrada-y-lectura-de-datos)
 
-Fuentes de información 2: [Condicionales en Python](https://www.programarya.com/Cursos/Python/Condicionales)
+**Fuentes de información 2:** [Condicionales en Python](https://www.programarya.com/Cursos/Python/Condicionales)
 
-Fuentes de informacion 3: [Ciclo Repetitivo](https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-while)
+**Fuentes de informacion 3:** [Ciclo Repetitivo](https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-while)
