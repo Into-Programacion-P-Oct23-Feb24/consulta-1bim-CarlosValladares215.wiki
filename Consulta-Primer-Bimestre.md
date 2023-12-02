@@ -56,6 +56,7 @@ else:
 
 ### Ciclo Repetitivo
 **Ciclo While:**
+
 Los ciclos **while** son una estructura cíclica, que nos permite ejecutar una o varias líneas de código de manera repetitiva sin necesidad de tener un valor inicial e incluso a veces sin siquiera conocer cuando se va a dar el valor final que esperamos. En Python este ciclo repetitivo consta de la palabra clave **while** que se encarga de iniciar esta estructura repetitiva y también de verificar si la condición es verdadera, así mismo al final de la línea de código se deberá poner dos puntos. El ciclo while tiene la siguiente estructura
 
 ```
