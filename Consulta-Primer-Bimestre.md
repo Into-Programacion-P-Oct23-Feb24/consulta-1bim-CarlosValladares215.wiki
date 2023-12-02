@@ -17,7 +17,7 @@ Existen diversas formas de ingresar datos por teclado en Python, y una de ellas 
 
 ***
 
-## 2. Condicionales en Python y ciclo while en Python
+## 2. Condicionales y ciclo while en Python
 
 ***
 
