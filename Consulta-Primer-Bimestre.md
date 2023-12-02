@@ -64,13 +64,10 @@ while n != 6:
        n = n + 1
        print("Numero",n)
 ```
-### Bibliografia
-1. ¿Cómo ingresar datos por teclado en Python? 
+### Fuentes de informaciónn
 
-https://www.programarya.com/Cursos/Python/entrada-y-lectura-de-datos
+Fuentes de información 1: [1. ¿Cómo ingresar datos por teclado en Python?](https://www.programarya.com/Cursos/Python/entrada-y-lectura-de-datos)
 
-2. Condicionales en Python y ciclo while en Python
+Fuentes de información 2: [Condicionales en Python](https://www.programarya.com/Cursos/Python/Condicionales)
 
-Condicionales en Python: https://www.programarya.com/Cursos/Python/Condicionales
-
-Ciclo Repetitivo: https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-while
+Fuentes de informacion 3: [Ciclo Repetitivo](https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-while)
