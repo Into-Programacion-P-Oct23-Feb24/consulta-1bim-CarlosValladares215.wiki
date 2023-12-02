@@ -66,7 +66,7 @@ while n != 6:
        n = n + 1
        print("Numero",n)
 ```
-### Fuentes de información
+## Fuentes de información
 
 **Fuentes de información 1:** [¿Cómo ingresar datos por teclado en Python?](https://www.programarya.com/Cursos/Python/entrada-y-lectura-de-datos)
 
